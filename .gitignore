@@ -5,3 +5,12 @@ obj/
 *.o
 *.depend
 *.layout
+*.save
+*.bak
+
+# Operating system files
+Thumbs.db
+thumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
