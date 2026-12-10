@@ -6,3 +6,4 @@ Four Code::Blocks OpenGL task projects.
 - `Task2` - `GlSecTask2`
 - `Task3` - `GlSecTask3`
 - `Task4` - `GlSecTask4`
+- `SnakeGame` - `SnakeGame`
